@@ -1,4 +1,3 @@
-# Node Map
 I started with the idea to have the control points in a line between the times so each team would have an easy point to capture, medium in the middle, and a hard to capture one on the other team's side which would make it feel somewhat like an attack/defend game mode where there's an order to how you capture the points but each team is able to switch between both depending on what they need at the time which would create more dynamic gameplay. I eventually decided a straight line would be hard to make a good map around so moved them to be diagonal while keeping the idea that each team has a control point that's closer to them.
 
 I made a somewhat basic node map while i was still figuring out the idea
