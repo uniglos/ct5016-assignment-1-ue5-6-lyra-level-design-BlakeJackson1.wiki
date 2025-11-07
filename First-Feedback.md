@@ -5,7 +5,7 @@ People on seemed to find the level fun which was good to see.
 <img width="906" height="377" alt="image" src="https://github.com/user-attachments/assets/7060f059-4b5b-4170-9479-1224665f9560" />
 It was pretty easy to spawn camp due to not having enough spawn protections.
 <img width="911" height="641" alt="image" src="https://github.com/user-attachments/assets/89e69566-e95c-4d79-84bb-b44e21a9d17e" />
-The balance changes to the guns seemed to work quite well as most are about average in power which was the intention, although the grenade changes were controversial due to people being used to it being very overpowered in everyone else's maps.
+The balance changes to the guns seemed to work quite well as most are about average in power which was the intention, I might make them slightly stronger to make the level focus more on gunplay, although the grenade changes were controversial due to people being used to it being very overpowered in everyone else's maps.
 <img width="911" height="1156" alt="image" src="https://github.com/user-attachments/assets/ac3b311e-62a1-4ad5-8673-e01139430466" />
 People were not happy with the grenade cooldown meaning you only had about 1 per life rather than being able to constantly throw them out but in a capture point map especially that would be terrible for balance, any time a team tries to capture a point one grenade could take out half the team if it was not nerfed. 
 
