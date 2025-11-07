@@ -15,5 +15,7 @@ In terms of the guns some people were not able to find the weapon pickups so I w
 
 As was the case in all maps, the melee attack was very overpowered and quickly became the meta. I will try to make it weaker so it works as a quick finisher if you run out of ammo but itself won't be a good weapon to use.
 
+Some other feedback was that the red team had an advantage with the walls and cars being red as they could somewhat blend in so I will try to find different colours if possible.
+
 Overall the map was rated quite well so I can be confident the concept is quite good.
 <img width="900" height="292" alt="image" src="https://github.com/user-attachments/assets/41794fc4-4b6c-410a-af0d-dc86b3f42912" />
