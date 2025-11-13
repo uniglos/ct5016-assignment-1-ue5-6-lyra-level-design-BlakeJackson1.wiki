@@ -1,7 +1,7 @@
 This is the feedback gotten from the first playtest.
 26 people responded to the survey
 <img width="271" height="80" alt="image" src="https://github.com/user-attachments/assets/7b53aeb5-11d8-4f9a-83a0-8dc8c5c3cbad" />
-People on seemed to find the level fun which was good to see.
+People seemed to find the level fun which was good to see.
 <img width="906" height="377" alt="image" src="https://github.com/user-attachments/assets/7060f059-4b5b-4170-9479-1224665f9560" />
 It was pretty easy to spawn camp due to not having enough spawn protections.
 <img width="911" height="641" alt="image" src="https://github.com/user-attachments/assets/89e69566-e95c-4d79-84bb-b44e21a9d17e" />
