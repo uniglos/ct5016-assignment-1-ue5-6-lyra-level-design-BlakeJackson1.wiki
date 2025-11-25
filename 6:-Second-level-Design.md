@@ -16,4 +16,4 @@ Again this seemed to work quite effectively as few people had much issue with sp
 
 <img width="982" height="925" alt="image" src="https://github.com/user-attachments/assets/0d296722-14ee-4e37-a271-bbeb39a07630" />
 
-The overall top down view of the map hasn't changed much but shows some of the smaller additions such as tree variation in the park, the trolley area being larger as people found it too small before and the area in the bottom right that will become a play park in the third level iteration.
+The overall top down view of the map hasn't changed much but shows some of the smaller additions such as better tree variation in the park, the trolley area being larger as people found it too small before and the area in the bottom right that will become a play park in the third level iteration.
